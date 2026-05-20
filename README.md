@@ -1,16 +1,10 @@
-# ✈️ SkyBook — Flight Management PWA
+#  SkyBook — Flight Management PWA
 
 A full-featured Flight Management web app built with **Next.js 14**, **Supabase**, **Zustand**, and **Tailwind CSS**. Passengers can search flights, select seats on an interactive map, book, reschedule, and cancel — all in a beautiful, responsive PWA.
 
 ---
 
-## 🚀 Live Demo
-
-> Deploy to Vercel — see setup instructions below.
-
----
-
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Layer | Technology |
 |-------|-----------|
@@ -22,7 +16,7 @@ A full-featured Flight Management web app built with **Next.js 14**, **Supabase*
 
 ---
 
-## 📦 Local Setup
+##  Local Setup
 
 ### 1. Clone & Install
 
@@ -67,7 +61,7 @@ Open [http://localhost:3000](http://localhost:3000)
 
 ---
 
-## 🧪 Test Account
+##  Test Account
 
 After running the seed, register a test account via the app UI or Supabase dashboard:
 
@@ -78,7 +72,7 @@ After running the seed, register a test account via the app UI or Supabase dashb
 
 ---
 
-## 🗄️ Zustand Store Design
+##  Zustand Store Design
 
 ### `useFlightStore`
 
@@ -119,7 +113,7 @@ Both stores expose a `reset()` action triggered:
 
 ---
 
-## 🗂️ Database Schema
+##  Database Schema
 
 ```
 flights       → 8 seeded flights across 4 routes
@@ -137,7 +131,7 @@ reschedules   → Tracks flight changes with fee
 
 ---
 
-## ✅ Feature Checklist
+##  Feature Checklist
 
 - [x] Flight search with origin, destination, date, class, passengers
 - [x] Results listing with price, duration, class
@@ -155,17 +149,6 @@ reschedules   → Tracks flight changes with fee
 - [x] PWA: manifest, service worker, offline fallback, install banner
 - [x] Fully responsive (mobile, tablet, desktop)
 - [x] TypeScript throughout
-
----
-
-## 🌐 Vercel Deployment
-
-```bash
-npm i -g vercel
-vercel
-```
-
-Add your environment variables in the Vercel dashboard under **Settings → Environment Variables**.
 
 ---
 
